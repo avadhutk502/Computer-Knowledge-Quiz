@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Computer Knowledge Quiz</title>
+
+    
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Trebuchet MS', Arial, sans-serif;
+            background: #101827;
+            color: #f1f5f9;
+            margin: 0;
+            padding: 35px 6%;
+        }
+
+                header {
+            margin-bottom: 35px;
+            padding: 25px 30px;
+            background: #1e293b;
+            border-radius: 16px;
+            border-left: 5px solid #22d3ee;
+        }
+
+        h1 {
+            color: #22d3ee;
+            font-size: 36px;
+            text-align: left;
+            margin: 5px 0 8px;
+            letter-spacing: 1px;
+        }
+
+        .subtitle {
+            color: #94a3b8;
+            font-size: 15px;
+            margin: 0;
+        }
+
+        .tag {
+            display: inline-block;
+            color: #22d3ee;
+            background: #164e63;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin-bottom: 12px;
+        }
+
+               .quiz-container {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+               .box {
+            width: 100%;
+            margin: 0;
+            padding: 25px;
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-top: 4px solid #22d3ee;
+            border-radius: 14px;
+            text-align: left;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+        }
+
+       
+        h3 {
+            color: #f8fafc;
+            font-size: 17px;
+            line-height: 1.6;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+
+               input[type="radio"] {
+            accent-color: #22d3ee;
+            cursor: pointer;
+            width: 16px;
+            height: 16px;
+            vertical-align: middle;
+        }
+
+        label {
+            display: inline-block;
+            color: #cbd5e1;
+            line-height: 2.2;
+            font-size: 14px;
+            cursor: pointer;
+            padding: 3px 8px;
+            border-radius: 6px;
+                   }
+
+        label:hover {
+            color: #22d3ee;
+            background: #334155;
+        }
+
+                .yes, .no {
+            display: none;
+            padding: 12px;
+            margin-top: 18px;
+            border-radius: 8px;
+            font-size: 13px;
+            font-weight: bold;
+            line-height: 1.6;
+        }
+
+        .yes {
+            color: #4ade80;
+            background: #123b30;
+            border-left: 4px solid #22c55e;
+        }
+
+        .no {
+            color: #f87171;
+            background: #451f29;
+            border-left: 4px solid #ef4444;
+        }
+
+               .right:checked ~ .yes {
+            display: block;
+        }
+
+        .wrong:checked ~ .no {
+            display: block;
+        }
+
+        
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <span class="tag">KNOWLEDGE TEST</span>
+        <h1>Computer Knowledge Quiz</h1>
+        <p class="subtitle">Challenge yourself and test your computer knowledge!</p>
+    </header>
+
+    <div class="quiz-container">
+
+                <div class="box">
+            <h3>1. What does CPU stand for?</h3>
+
+            <input type="radio" name="q1" id="q1a" class="right">
+            <label for="q1a">a) Central Processing Unit</label><br>
+
+            <input type="radio" name="q1" id="q1b" class="wrong">
+            <label for="q1b">b) Computer Personal Unit</label><br>
+
+            <input type="radio" name="q1" id="q1c" class="wrong">
+            <label for="q1c">c) Central Program Utility</label><br>
+
+            <input type="radio" name="q1" id="q1d" class="wrong">
+            <label for="q1d">d) Control Processing User</label>
+
+            <p class="yes">✓ Correct! CPU stands for Central Processing Unit.</p>
+            <p class="no">✗ Wrong. The answer is Central Processing Unit.</p>
+        </div>
+
+               <div class="box">
+            <h3>2. Which of these is an operating system?</h3>
+
+            <input type="radio" name="q2" id="q2a" class="wrong">
+            <label for="q2a">a) Chrome</label><br>
+
+            <input type="radio" name="q2" id="q2b" class="right">
+            <label for="q2b">b) Linux</label><br>
+
+            <input type="radio" name="q2" id="q2c" class="wrong">
+            <label for="q2c">c) MS Word</label><br>
+
+            <input type="radio" name="q2" id="q2d" class="wrong">
+            <label for="q2d">d) Google</label>
+
+            <p class="yes">✓ Correct! Linux is an operating system.</p>
+            <p class="no">✗ Wrong. The answer is Linux.</p>
+        </div>
+
+                <div class="box">
+            <h3>3. Which memory loses its data when the power is turned off?</h3>
+
+            <input type="radio" name="q3" id="q3a" class="wrong">
+            <label for="q3a">a) ROM</label><br>
+
+            <input type="radio" name="q3" id="q3b" class="wrong">
+            <label for="q3b">b) Hard disk</label><br>
+
+            <input type="radio" name="q3" id="q3c" class="right">
+            <label for="q3c">c) RAM</label><br>
+
+            <input type="radio" name="q3" id="q3d" class="wrong">
+            <label for="q3d">d) Pen drive</label>
+
+            <p class="yes">✓ Correct! RAM loses its data when power is turned off.</p>
+            <p class="no">✗ Wrong. The answer is RAM.</p>
+        </div>
+
+                <div class="box">
+            <h3>4. What does URL stand for?</h3>
+
+            <input type="radio" name="q4" id="q4a" class="wrong">
+            <label for="q4a">a) Universal Reading Link</label><br>
+
+            <input type="radio" name="q4" id="q4b" class="wrong">
+            <label for="q4b">b) Uniform Running Language</label><br>
+
+            <input type="radio" name="q4" id="q4c" class="wrong">
+            <label for="q4c">c) User Resource List</label><br>
+
+            <input type="radio" name="q4" id="q4d" class="right">
+            <label for="q4d">d) Uniform Resource Locator</label>
+
+            <p class="yes">✓ Correct! URL stands for Uniform Resource Locator.</p>
+            <p class="no">✗ Wrong. The answer is Uniform Resource Locator.</p>
+        </div>
+
+                <div class="box">
+            <h3>5. Which protocol is used to upload files to a web server?</h3>
+
+            <input type="radio" name="q5" id="q5a" class="right">
+            <label for="q5a">a) FTP</label><br>
+
+            <input type="radio" name="q5" id="q5b" class="wrong">
+            <label for="q5b">b) SMTP</label><br>
+
+            <input type="radio" name="q5" id="q5c" class="wrong">
+            <label for="q5c">c) POP3</label><br>
+
+            <input type="radio" name="q5" id="q5d" class="wrong">
+            <label for="q5d">d) DHCP</label>
+
+            <p class="yes">✓ Correct! FTP is used to upload files to a web server.</p>
+            <p class="no">✗ Wrong. The answer is FTP.</p>
+        </div>
+
+    </div>
+
+    </body>
+</html>
